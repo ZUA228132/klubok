@@ -1,42 +1,36 @@
-# 🧶 КЛУБОК
+<div align="center">
+  <img src="https://i.imgur.com/EJPGWKN.png" alt="КЛУБОК logo" width="120"/>
 
-```
-██╗  ██╗██╗     ██╗   ██╗██████╗  ██████╗ ██╗  ██╗
-██║ ██╔╝██║     ██║   ██║██╔══██╗██╔═══██╗██║ ██╔╝
-█████╔╝ ██║     ██║   ██║██████╔╝██║   ██║█████╔╝ 
-██╔═██╗ ██║     ██║   ██║██╔═══╝ ██║   ██║██╔═██╗ 
-██║  ██╗███████╗╚██████╔╝██║     ╚██████╔╝██║  ██╗
-╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚═╝      ╚═════╝ ╚═╝  ╚═╝
-```
+  # 🧶 КЛУБОК  
+  _Связь, которая всегда с тобой_
 
-[![GitHub release](https://img.shields.io/github/v/release/username/klubok?style=flat-square)](https://github.com/username/klubok/releases)
-[![GitHub stars](https://img.shields.io/github/stars/username/klubok?style=flat-square)](https://github.com/username/klubok/stargazers)
-[![License](https://img.shields.io/github/license/username/klubok?style=flat-square)](./LICENSE)
-[![Platform](https://img.shields.io/badge/platform-Windows%20|%20Linux%20|%20macOS-blue?style=flat-square)](#)
-
-> 📞 Свободное приложение для звонков и чатов, работающее даже во время блокировок в России.
+  [![GitHub release](https://img.shields.io/github/v/release/username/klubok?style=for-the-badge&color=brightgreen)](https://github.com/username/klubok/releases)
+  [![GitHub stars](https://img.shields.io/github/stars/username/klubok?style=for-the-badge&color=yellow)](https://github.com/username/klubok/stargazers)
+  [![License](https://img.shields.io/github/license/username/klubok?style=for-the-badge&color=blue)](./LICENSE)
+  [![Platform](https://img.shields.io/badge/platform-Windows%20|%20Linux%20|%20macOS-purple?style=for-the-badge)](#)
+</div>
 
 ---
 
 ## ✨ Возможности
 
-- 🔒 **Безопасные звонки** — сквозное шифрование.  
-- 💬 **Встроенный чат** — мгновенные сообщения с друзьями.  
-- 🌍 **Работает даже при блокировках** — встроенные механизмы обхода цензуры.  
+- 🔒 **Безопасные звонки** — сквозное шифрование для приватности.  
+- 💬 **Чат внутри приложения** — общение не только голосом.  
+- 🌍 **Обход блокировок** — работает в условиях цензуры.  
 - 📱 **Кроссплатформенность** — Windows, Linux, macOS и мобильные устройства.  
-- 👐 **Открытый исходный код** — для сообщества и вместе с сообществом.  
-- ⚡ **Простота** — всё лишнее убрано, только звонки и общение.  
+- 👐 **Open Source** — полностью открытый исходный код.  
+- ⚡ **Простой и удобный интерфейс**.  
 
 ---
 
 ## 💎 Премиум
 
-Для тех, кто хочет больше:
+🔥 Для тех, кто хочет выделяться:  
 
-- 🔢 **Красивый номер телефона** — персонализируйте свой профиль.  
-- 👤 **Уникальный юзернейм** — легко находить и запоминать.  
-- 🎥 **Видеоаватары** — оживите ваш профиль.  
-- 🌟 **Поддержка проекта** — помогите развитию КЛУБКА.  
+- 🔢 Красивый **номер телефона**  
+- 👤 Уникальный **юзернейм**  
+- 🎥 Живые **видеоаватары**  
+- 🌟 Поддержка проекта и ранний доступ к новым фичам  
 
 ---
 
@@ -50,16 +44,16 @@ make install
 ```
 
 ### Windows
-Скачайте [последний релиз](https://github.com/username/klubok/releases) и установите приложение.
+Скачайте 👉 [последний релиз](https://github.com/username/klubok/releases) и установите приложение.
 
 ---
 
 ## 📖 Использование
 
-1. Запустите приложение.  
-2. Авторизуйтесь или создайте аккаунт.  
-3. Добавьте контакт или напишите в чат.  
-4. Совершите звонок одним кликом.  
+1. Запустите КЛУБОК  
+2. Авторизуйтесь или создайте аккаунт  
+3. Добавьте контакт или напишите в чат  
+4. Совершите звонок одним кликом  
 
 ---
 
@@ -83,10 +77,10 @@ npm run dev
 
 ## 🤝 Вклад в проект
 
-Мы приветствуем вклад сообщества!  
-- Создайте issue при нахождении багов.  
-- Предлагайте новые функции.  
-- Делитесь проектом с друзьями.  
+Мы рады вашему участию:  
+- 🐞 Создавайте issue, если нашли баг  
+- 💡 Предлагайте идеи  
+- 📢 Делитесь проектом с друзьями  
 
 ---
 
@@ -98,9 +92,11 @@ npm run dev
 
 ## 🌐 Сообщество
 
-- Telegram-канал: [@klubok_app](https://t.me/klubok_app)  
-- GitHub Issues: [обсуждения и баги](https://github.com/username/klubok/issues)  
+- 📢 Telegram: [@klubok_app](https://t.me/klubok_app)  
+- 🛠 GitHub Issues: [обсуждения и баги](https://github.com/username/klubok/issues)  
 
 ---
 
-> 🧵 _КЛУБОК: связь и свобода в одном приложении._
+<div align="center">
+  🧵 <i>КЛУБОК: связь и свобода в одном приложении</i>  
+</div>
